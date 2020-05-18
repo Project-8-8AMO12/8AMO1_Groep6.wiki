@@ -2,6 +2,7 @@ Zie document: Project 8 Backend 01 Oriëntatie
 
 # Takenlijst
 Gedaan door: 
+~max: ik zal na dat alle lessen zijn geweest de taken die ik kan bedenken toevoegen en zo uitgebreid mogenlijk neer zetten, als je dan nog iets bedenkt kan je het toevoegen
 [In Github kun je Kanban boards aanmaken, een soort Trello Boards. Je vindt dit bovenaan in het menu onder Projects. Er is een board aangemaakt met als naam Takenlijst. Zet hierin de takenlijst die je vorige week gemaakt hebt. Iedere taak moet kort zijn (binnen een paar uur te realiseren) en gekoppeld worden aan 1 persoon. 
 Vermeld hieronder of dat gebeurd is en hoe dat ging]
 
@@ -15,6 +16,7 @@ Gedaan door:
 
 # Desktop App
 Gedaan door: 
+~max: ik stel voor om smartgit te gebruiken
 [Kies als groep een desktop app die jullie willen gebruiken (github desktop, gitkraken et cetera). Vermeld hier welke je gekozen hebben en waarom]
 
 # Laravel Repo
