@@ -32,8 +32,10 @@ Geen package kunnen vinden die geschikt is.
 ## Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
 Admin package gevonden en geinstaleerd
+
 **Wat ga je vandaag doen?**
 Aanpassingen maken in de package
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Super admin rechten toevoegen voor de beheerder.
 
