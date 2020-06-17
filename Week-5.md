@@ -1,11 +1,14 @@
 # Maandag
 
-## Naam1
+## Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
+Onderzoek gedaan naar een admin menu package
 
 **Wat ga je vandaag doen?**
+De admin menu package instaleren, aanpassen en pushen naar github
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Superadmin rechten toevoegen
 
 
 ## Naam2 
