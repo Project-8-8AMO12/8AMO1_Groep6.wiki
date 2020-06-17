@@ -2,13 +2,13 @@
 
 ## Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
-Onderzoek gedaan naar een admin menu package
+Team overleg gehad, sinds we zijn samengevoegd en alles herbespreken 
 
 **Wat ga je vandaag doen?**
-De admin menu package instaleren, aanpassen en pushen naar github
+Onderzoek doen naar een admin menu package
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-Superadmin rechten toevoegen
+Geen package kunnen vinden die geschikt is.
 
 
 ## Naam2 
@@ -29,13 +29,13 @@ Superadmin rechten toevoegen
 
 # Donderdag
 
-## Naam1
+## Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Admin package gevonden en geinstaleerd
 **Wat ga je vandaag doen?**
-
+Aanpassingen maken in de package
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Super admin rechten toevoegen voor de beheerder.
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
