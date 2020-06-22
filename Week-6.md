@@ -12,9 +12,12 @@ Nee
 ## max
 **Wat heb je sinds de vorige stand-up gedaan?**
 een begin gemaakt aan de contact pagina
+
 **Wat ga je vandaag doen?**
 ik hoop er op dat ik de contact pagina functioneel heb
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+misschien minmaale hulp met github/gitkraken
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
