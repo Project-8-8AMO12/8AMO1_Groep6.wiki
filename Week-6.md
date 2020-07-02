@@ -28,13 +28,13 @@ misschien minmaale hulp met github/gitkraken
 
 # Donderdag
 
-## Naam
+## Dylan
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Issue's getest, Beheerders kunnen toevoegen, aanpassen en verwijderen
 **Wat ga je vandaag doen?**
-
+Verder werken aan de beheerders toevoegen, aanpassen en verwijderen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
